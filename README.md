@@ -1,193 +1,231 @@
+ <div align="center">
 
-<div align="center">
-  <img src="github-banner.png" width="100%" alt="Siva Narayana Gali - Software Developer Portfolio Banner">
+# Siva Narayana Gali
+
+### Software Developer | AI/ML Engineer | Product Builder
+
+**Building intelligent applications that solve real-world problems.**
+
+[LinkedIn](https://linkedin.com/in/siva-narayana-gali) · [GitHub](https://github.com/Gali-3)
+
 </div>
-
-<h1 align="center">👋 Hi, I'm Siva Narayana Gali</h1>
-
-<h3 align="center">Software Developer | AI & Machine Learning Enthusiast | Problem Solver</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=Python+%7C+Java+%7C+SQL;Exploring+Generative+AI+and+Multi-Agent+Systems;Building+Intelligent+Software+Solutions;Dream+%7C+Code+%7C+Build+%7C+Grow" alt="Typing SVG">
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/siva-narayana-gali">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/Gali-3">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-</p>
 
 ---
 
-## 🚀 About Me
+## 👋 About Me
 
-I am an Electronics and Communication Engineering graduate (2026), passionate about software development, Artificial Intelligence, Generative AI, and data analytics.
+I am an Electronics and Communication Engineering graduate (2026), passionate about software development, Artificial Intelligence, Machine Learning, and building practical technology products.
 
-I enjoy transforming ideas into practical applications by combining programming, modern technologies, and problem-solving skills.
+I enjoy transforming ideas into working applications by combining programming, data analysis, AI technologies, and problem-solving.
 
-- 🎓 Electronics and Communication Engineering Graduate – 2026
-- 💻 Interested in Software Development and AI Engineering
-- 🤖 Exploring Generative AI, RAG, and Multi-Agent Systems
-- 🐍 Working with Python and Java programming
-- 📊 Interested in Data Analytics and Business Intelligence
-- 🌱 Continuously learning new technologies and development practices
-- 🎯 Focused on building real-world projects and improving technical skills
+- 💻 Programming with Python, Java, and SQL.
+- 🤖 Building AI and Machine Learning applications.
+- 🧠 Exploring Generative AI, RAG, and multi-agent systems.
+- 📊 Working with data analytics and intelligent decision-support systems.
+- 🚀 Interested in developing original software products that address real-world challenges.
+- 🎯 Focused on continuous learning, engineering quality, and practical innovation.
+
+My long-term goal is to build meaningful technology products rather than simply use technology.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 💻 Programming Languages
+**Programming Languages**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🤖 Artificial Intelligence & Generative AI
+**AI, Machine Learning & Generative AI**
 
-<p>
-  <img src="https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white">
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge">
-  <img src="https://img.shields.io/badge/RAG-007ACC?style=for-the-badge">
-</p>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-007ACC?style=for-the-badge)
 
-### ⚙️ Frameworks, Databases & Tools
+**Frameworks, Databases & Tools**
 
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-</p>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-### 📊 Data Analytics & Visualization
+**Data Analytics & Visualization**
 
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white">
-</p>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
 ---
 
-## 💼 Featured Projects
+## 🚀 Featured Projects
 
-### 1. 🤖 AI AgentOps Platform
+### 1. SYNTRA — Adaptive Business Intelligence & Decision Engine
+
+**Flagship Project | Decision Intelligence | Full-Stack Development**
+
+An adaptive business decision-support platform designed to investigate business problems, analyze evidence, identify possible causes, evaluate candidate solutions, and prepare structured recommendations for human review.
+
+**Key Capabilities**
+- Universal business problem and data analysis workflow.
+- Business insights and root-cause investigation.
+- Candidate solution discovery and comparison.
+- Feasibility, risk, confidence, and impact evaluation.
+- Scenario simulation and decision sensitivity analysis.
+- Evidence quality, gaps, and traceability assessment.
+- Human-governed review with safeguards against automatic business execution.
+
+**Technology Stack:** Python, FastAPI, React, Vite, Pandas, NumPy.
+
+🔗 **[Explore SYNTRA](https://github.com/Gali-3/SYNTRA)**
+
+---
+
+### 2. IndiSign — Indian Sign Language Recognition
+
+**Machine Learning | Computer Vision | Image Classification**
+
+A machine-learning project that recognizes Indian Sign Language alphabet gestures using image preprocessing, Histogram of Oriented Gradients (HOG), and a custom NumPy-based multiclass logistic regression model.
+
+**Results**
+- 24 alphabet classes.
+- 4,972 valid images.
+- 95.96% test accuracy.
+- 96.35% macro F1-score.
+- Train, validation, and test evaluation.
+
+**Technology Stack:** Python, NumPy, OpenCV, HOG, Machine Learning.
+
+🔗 **[Explore IndiSign](https://github.com/Gali-3/PRAICP-1000-IndiSignLang)**
+
+---
+
+### 3. Handwritten Digits Recognition
+
+**Machine Learning | Image Classification**
+
+A handwritten digit classification project using Support Vector Machine (SVM) with an RBF kernel.
+
+**Results**
+- 98.34% test accuracy.
+- Model evaluation on handwritten digit images.
+- Implemented prediction workflow.
+
+**Technology Stack:** Python, NumPy, Scikit-learn, SVM.
+
+🔗 **[Explore Project](https://github.com/Gali-3/-Handwritten-Digits-Recognition)**
+
+---
+
+### 4. AI AgentOps Platform
+
 **Multi-Agent Intelligence & LLMOps Control Center**
 
-An AI agent management and monitoring platform designed to demonstrate multi-agent workflows, request tracking, and response evaluation.
+A platform demonstrating agent-based request routing, response evaluation, activity tracking, and monitoring through an interactive dashboard.
 
-**Key Features:**
-- Developed a backend using Python and FastAPI.
-- Implemented General, Coding, and Document-focused agent modules.
-- Created automatic query routing to select an appropriate agent.
-- Built a Streamlit dashboard for monitoring system activity.
-- Integrated SQLite to store request logs and evaluation history.
-- Implemented keyword-overlap-based response evaluation.
-- Visualized request statistics and agent performance using Plotly.
+**Key Capabilities**
+- General, coding, and document-focused agent modules.
+- Query routing and request tracking.
+- Response evaluation.
+- SQLite-based request history.
+- Streamlit monitoring dashboard.
 
-**Technology Stack:** Python, FastAPI, Streamlit, SQLite, Pandas, Plotly
+**Technology Stack:** Python, FastAPI, Streamlit, SQLite, Pandas, Plotly.
 
-🔗 **[View AI AgentOps Project](https://github.com/Gali-3/AI-AgentOps-Platform)**
+🔗 **[Explore AI AgentOps](https://github.com/Gali-3/AI-AgentOps-Platform)**
 
-### 2. 🧠 Siva AI – Intelligent Document Assistant
-**AI-Powered Retrieval-Augmented Generation Application**
+---
 
-A document-based AI assistant that allows users to upload documents and ask questions about their content.
+### 5. Siva AI — Intelligent Document Assistant
 
-**Key Features:**
-- Developed an interactive document assistant using Streamlit.
-- Implemented document processing and retrieval workflows.
-- Used LangChain for retrieval-augmented generation.
-- Integrated Google Gemini for AI-generated responses.
-- Used ChromaDB for document vector storage and retrieval.
-- Designed a conversational interface for document-based question answering.
+**Generative AI | Retrieval-Augmented Generation**
 
-**Technology Stack:** Python, Streamlit, LangChain, Google Gemini AI, ChromaDB
+A document-based AI assistant that enables users to upload documents and ask questions about their contents.
 
-🔗 **[View Siva AI Project](https://github.com/Gali-3/rag-chatbot)**
+**Key Capabilities**
+- Document processing and retrieval.
+- Retrieval-Augmented Generation (RAG).
+- Conversational question answering.
+- Vector storage and semantic retrieval.
 
-### 3. 🎯 AI Interview Preparation System
-**Interview Question and Answer Evaluation Application**
+**Technology Stack:** Python, Streamlit, LangChain, Google Gemini, ChromaDB.
 
-A Python-based project designed to evaluate candidate answers by comparing them against expected keywords and generating feedback reports.
+🔗 **[Explore Siva AI](https://github.com/Gali-3/rag-chatbot)**
 
-**Key Features:**
-- Implemented keyword-based answer evaluation.
-- Compared candidate responses with expected technical keywords.
-- Identified missing concepts and skills.
-- Calculated answer-matching percentages.
-- Generated interview evaluation reports.
-- Designed the system to help identify knowledge gaps.
+---
 
-**Technology Stack:** Python, Keyword Matching, Text Processing
+### 6. Flight Price Prediction
 
-🔗 **[View AI Interview Project](https://github.com/Gali-3/ai-interview)**
+**Supervised Machine Learning | Regression**
 
-### 4. 📊 Banking Transaction Analytics Dashboard
-**Power BI Dashboard for Banking Transaction Analysis**
+A machine-learning project that predicts flight fares using data preprocessing, feature engineering, and regression models.
 
-An interactive dashboard designed to analyze banking transaction performance and present meaningful business insights.
+**Results**
+- 10,683 original records.
+- 10,462 cleaned records.
+- Random Forest model R² score: 0.8927.
 
-**Key Features:**
-- Analyzed total, completed, and failed transactions.
-- Created a Completion Rate measure using DAX.
-- Developed KPIs for transaction performance.
-- Analyzed transactions by city, account type, date, and transaction type.
-- Used interactive visualizations to present transaction trends.
-- Designed a dashboard for understanding transaction performance.
+**Technology Stack:** Python, Pandas, NumPy, Scikit-learn, Machine Learning.
 
-**Technology Stack:** Power BI, DAX, Data Analytics, Data Visualization
+---
+
+### 7. Bank GoodCredit Analysis
+
+**Credit Risk Analytics | Machine Learning**
+
+A banking customer analysis project involving customer data processing, feature engineering, and credit-risk classification.
+
+**Project Work**
+- Processed 23,896 customer records.
+- Built a 165-column master feature dataset.
+- Developed and evaluated a Random Forest baseline model.
+- Evaluated classification performance using ROC-AUC and PR-AUC.
+
+**Technology Stack:** Python, SQL, MySQL, Pandas, NumPy, Scikit-learn.
 
 ---
 
 ## 📈 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gali-3&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gali-3&layout=compact&theme=tokyonight&hide_border=true" alt="Top Programming Languages">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Gali-3&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak">
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gali-3&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gali-3&layout=compact&theme=tokyonight&hide_border=true" alt="Top Programming Languages">
+
+<img src="https://streak-stats.demolab.com?user=Gali-3&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak">
+
+</div>
 
 ---
 
 ## 🎯 Current Focus
 
-- Strengthening Java and Python programming fundamentals.
-- Improving problem-solving and coding skills.
-- Learning backend development with FastAPI.
-- Exploring Generative AI and Multi-Agent Systems.
-- Understanding RAG architectures and AI application development.
-- Improving SQL and database management skills.
-- Building practical software development and AI projects.
+- Strengthening Java and Python programming.
+- Improving data structures, algorithms, and problem-solving.
+- Developing scalable backend applications.
+- Exploring Generative AI, RAG, and multi-agent architectures.
+- Building intelligent business applications.
+- Developing original products with practical value.
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  <a href="https://linkedin.com/in/siva-narayana-gali">
-    <img src="https://img.shields.io/badge/LinkedIn-Siva_Narayana_Gali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/Gali-3">
-    <img src="https://img.shields.io/badge/GitHub-Gali--3-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  💡 "Dream • Code • Build • Grow"
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/siva-narayana-gali)
 
-<h3 align="center">⭐ Thanks for visiting my GitHub profile! ⭐</h3>
+[![GitHub](https://img.shields.io/badge/GitHub-Gali--3-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gali-3)
+
+**Dream · Code · Build · Grow**
+
+⭐ Thanks for visiting my GitHub profile!
+
+</div>
