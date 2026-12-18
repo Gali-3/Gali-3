@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="github-banner.webp"
-       width="100%"
-       alt="Siva Narayana Gali - Software Developer and AI/ML Enthusiast">
+ <img src="Siva Narayana Gali GitHub Profile.png"
+     width="100%"
+     alt="Siva Narayana Gali - Software Developer and AI/ML Engineer">
 </div>
 
 <div align="center">
